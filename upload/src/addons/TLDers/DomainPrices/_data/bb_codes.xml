@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bb_codes>
+  <bb_code bb_code_id="tlders" bb_code_mode="replace" has_option="no" callback_class="" callback_method="" option_regex="" trim_lines_after="0" plain_children="1" disable_smilies="1" disable_nl2br="1" disable_autolink="1" allow_empty="0" allow_signature="0" editor_icon_type="" editor_icon_value="" active="1">
+    <replace_html><![CDATA[<div class="tlders-widget" data-tlders data-tld="{text}"></div><script async src="https://www.tlders.com/embed.js"></script>]]></replace_html>
+    <replace_html_email><![CDATA[<a href="https://www.tlders.com/tld/{text}">.{text} prices on TLDers</a>]]></replace_html_email>
+    <replace_text><![CDATA[]]></replace_text>
+    <example><![CDATA[com]]></example>
+  </bb_code>
+</bb_codes>

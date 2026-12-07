@@ -1,0 +1,16 @@
+{
+	"legacy_addon_id": "",
+	"title": "TLDers Domain Prices",
+	"description": "Adds a [tlders]com[/tlders] BB code that shows the cheapest registrars for a TLD, with live prices from TLDers.com.",
+	"version_id": 1000070,
+	"version_string": "1.0.0",
+	"dev": "TLDers",
+	"dev_url": "https://www.tlders.com/widget",
+	"faq_url": "",
+	"support_url": "https://www.tlders.com/contact",
+	"extra_urls": [],
+	"require": {
+		"XF": [2020070, "XenForo 2.2.0+"]
+	},
+	"icon": ""
+}
